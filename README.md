@@ -1,6 +1,6 @@
 # Awesome-Email-Newsletter-Software
 
-# Top Email Newsletter Software Ecosystem
+## Top Email Newsletter Software Ecosystem
 
 **Curated List of SaaS Platforms & Open-Source GitHub Projects**  
 *Focused on Newsletter Publishing, Paid Subscriptions & Self-Hosted Sending*  
