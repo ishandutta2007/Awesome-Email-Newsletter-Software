@@ -86,9 +86,9 @@ The sector exhibits **moderate fragmentation**:
 
 ## 💻 Open-Source GitHub Projects 🛠️
 
-*Self-hosted newsletter platforms, mail servers, and marketing automation systems. Sorted strictly by **GitHub Star Count (descending)**. Every star badge links directly to that repository's stargazers page.*
+*Self-hosted newsletter platforms, mail servers, and marketing automation systems. Sorted strictly by **GitHub Stars_Count (descending)**. Every Stars_Badge links directly to that repository's stargazers page.*
 
-| Repository | GitHub Stars | License & Stack | Description & Highlights |
+| Repository | GitHub_Stars | License & Stack | Description & Highlights |
 |:---|:---:|:---:|:---|
 | **[Ghost](https://github.com/TryGhost/Ghost)** | [![Stars](https://img.shields.io/github/stars/TryGhost/Ghost?style=social&color=white)](https://github.com/TryGhost/Ghost/stargazers) | `MIT`<br/>Node.js, MySQL | 🌟 **The premier open-source publishing & newsletter platform.** Modern web publication platform with built-in email newsletters, Stripe member subscriptions, zero platform fees, and rich editing. Excellent for media publications and creator businesses. |
 | **[Listmonk](https://github.com/knadh/listmonk)** | [![Stars](https://img.shields.io/github/stars/knadh/listmonk?style=social&color=white)](https://github.com/knadh/listmonk/stargazers) | `AGPL-3.0`<br/>Go, PostgreSQL | ⚡ **Blazing-fast newsletter and mailing list manager.** Packaged as a single Go binary. Easily manages millions of subscribers with high sending throughput, SQL segmentations, multi-SMTP relays, and complete REST API control. |
